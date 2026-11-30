@@ -365,7 +365,7 @@ export const apiData = [
           {
             label: "UPI Payment",
             content: ["UPI ID: 7981937656@okbizaxis"],
-            qr: "/upi-qr.png"
+            qr: "/upi-qr.webp"
           },
           {
             label: "Other Methods",

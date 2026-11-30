@@ -29,7 +29,7 @@ export const metadata = {
     siteName: 'HHO - Helping Hands Organization',
     images: [
       {
-        url: 'https://hho.sreecharandesu.in/og-image.png',
+        url: 'https://hho.sreecharandesu.in/og-image.webp',
         width: 1200,
         height: 630,
         alt: 'Helping Hands Organization',
@@ -43,7 +43,7 @@ export const metadata = {
     title: 'HHO – Helping Hands Org',
     description:
       'HHO is a student-led initiative at RGUKT Ongole dedicated to providing emergency relief and support.',
-    images: ['https://hho.sreecharandesu.in/og-image.png'],
+    images: ['https://hho.sreecharandesu.in/og-image.webp'],
   },
 };
 

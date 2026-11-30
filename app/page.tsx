@@ -311,7 +311,7 @@ export default function HomePage() {
       <header className="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
           <div className="flex items-center space-x-3 cursor-pointer" onClick={() => window.scrollTo(0,0)}>
-            <img src="/logo.png" alt={config.header?.logoAlt} className="w-10 h-10" />
+            <img src="/logo.webp" alt={config.header?.logoAlt} className="w-10 h-10" />
             <h1 className="text-2xl font-bold text-red-600">{config.header?.brand}</h1>
           </div>
           <nav className="hidden md:flex items-center space-x-8">

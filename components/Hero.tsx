@@ -179,7 +179,7 @@ export default function EnhancedHeroSection({ openDonatePopup }: EnhancedHeroSec
             aria-label={componentData?.accessibility.logoAlt}
           >
             <img
-              src="/logo.png"
+              src="/logo.webp"
               alt={componentData?.accessibility.logoAlt}
               className="w-32 h-32 object-contain drop-shadow-lg"
               {...pulseAnimation}

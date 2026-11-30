@@ -1,23 +1,34 @@
 # hho-site
 
-public website for helping hands organization: about, announcements, current fundraising, urgent help, stories of impact and a photo gallery.
+I built this for Helping Hands Organization (HHO) — a student-led nonprofit at RGUKT Ongole. The site covers about, announcements, fundraising, urgent help, impact stories, and a photo gallery.
 
-## stack
+**Live:** https://hho.sreecharandesu.in
 
-next.js 15 · react 19 · tailwind css 4 · framer motion · typescript
+![HHO site](public/og-image.webp)
 
-## run locally
+## Run locally
 
 ```bash
 npm install
 npm run dev
+```
+
+Production build:
+
+```bash
 npm run build && npm start
 ```
 
-## env
+No env vars required. Page content is static data in `lib/api.ts`. See [SETUP.md](SETUP.md) for planned admin variables.
 
-none in code today. page content is static data in `lib/api.ts`. [SETUP.md](SETUP.md) lists variables for planned admin features.
+## Stack
 
+Next.js 15 · React 19 · TypeScript · Tailwind CSS 4 · Framer Motion
 
-## Consistency & Discipline
-This project is maintained regularly to ensure documentation clarity and code quality. Small, daily improvements are prioritized over large, infrequent updates.
+## Tests
+
+None.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
